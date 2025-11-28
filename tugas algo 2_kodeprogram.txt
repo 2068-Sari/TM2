@@ -1,0 +1,19 @@
+# input nilai tugas, UTS, dan UAS
+nt1 = float(input("masukkan nilai tugas pertama: "))
+nt2 = float(input("masukkan nilai tugas kedua: "))
+nt3 = float(input("masukkan nilai tugas ketiga: "))
+uts = float(input("masukkan nilai UTS: "))
+uas = float(input("masukkan nilai UAS: "))
+
+    #menghitung rata-rata
+rata_rata = (nt1 + nt2 + nt3 + uts + uas) / 5
+
+    #mengecek kelulusan
+if rata_rata >= 70:
+    print(20*"=")
+    print("Selamatt Anda Luluss")
+    print(20*"=")
+else:
+    print(20*"=")
+    print("masih belum rejekinya")
+    print(20*"=")
